@@ -1,0 +1,6 @@
+{
+  "name": "NEXO 3D — Tres en Raya",
+  "description": "Juego clásico de 3 en raya en 3D con tablero flotante, animaciones fluidas, multijugador local, IA, efectos de partículas, audio envolvente, estadísticas y clasificación global.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
